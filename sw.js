@@ -1,5 +1,5 @@
 /* quranlearning.app - service worker */
-const VERSION = 'v2.0.1';
+const VERSION = 'v2.2.3';
 const CACHE_NAME = 'quranlearning.app-' + VERSION;
 const CACHE_PREFIX = 'quranlearning.app-';
 const AUDIO_CACHE = 'hifz-audio-v1';       // used by the page for verse audio - must NOT be deleted
